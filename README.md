@@ -1,5 +1,5 @@
 
-# Java Programs - Day 01
+# Java Programs - 1.12.26
 
 This folder contains 5 Java programs with their outputs.
 

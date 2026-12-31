@@ -1,0 +1,33 @@
+class SpecialNumbers {
+    public static void main(String[] args) {
+
+        int count = 0;
+
+        for (int i = 1; i <= 1000; i++) {
+
+            int num = i;
+            int sum = 0;
+
+            // Calculate sum of digits
+            while (num > 0) {
+                int digit = num % 10;
+                sum = sum + digit;
+                num = num / 10;
+            }
+
+            // Skip if sum is not divisible by 5
+            if (sum % 5 != 0) {
+                continue;
+            }
+
+            // Display qualifying number
+            System.out.println(i);
+            count++;
+
+            // Stop after finding five numbers
+            if (count == 5) {
+                break;
+            }
+        }
+    }
+}

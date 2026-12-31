@@ -1,0 +1,27 @@
+import java.util.Scanner;
+
+public class AddBinary {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter first binary number: ");
+        int a = sc.nextInt();
+        System.out.print("Enter second binary number: ");
+        int b = sc.nextInt();
+        int carry = 0;
+        int result = 0;
+        int position = 1;
+        while (a > 0 || b > 0 || carry > 0) {
+            int bit1 = a % 10;
+            int bit2 = b % 10;
+            int sum = bit1 + bit2 + carry;
+            int bit = sum % 2;
+            carry = sum / 2;
+            result = result + bit * position;
+            position = position * 10;
+            a = a / 10;
+            b = b / 10;
+        }
+        System.out.println("Binary Addition = " + result);
+        sc.close();
+    }
+}
